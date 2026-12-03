@@ -20,7 +20,7 @@
             -moz-osx-font-smoothing: grayscale;
         }
 
-        /* Paleta institucional SpeedAgro en CSS puro para garantizar renderizado 100% */
+        /* Paleta institucional SpeedAgro en CSS puro */
         .text-sa-dark {
             color: #0A3622;
         }
@@ -38,7 +38,11 @@
         }
 
         .text-sa-silicongel {
-            color: #0D9488;
+            color: #16803C;
+        }
+
+        .text-sa-helix {
+            color: #65A30D;
         }
 
         .bg-sa-dark {
@@ -62,10 +66,10 @@
         }
 
         .bg-sa-silicongel {
-            background-color: #0D9488;
+            background-color: #16803C;
         }
 
-        /* Degradé suave y equilibrado sin contraste brusco */
+        /* Degradé suave y equilibrado */
         .sa-gradient-diagonal {
             background-color: #114D2F;
             background-image:
@@ -74,10 +78,10 @@
                 linear-gradient(225deg, #176138 0%, #114D2F 52%, #0D3F26 100%);
         }
 
-        /* Tarjeta protagonista verde claro vibrante */
-        .sa-card-featured {
-            background: linear-gradient(90deg, #1C7C38 0%, #228B42 55%, #279A4A 100%);
-            box-shadow: 0 10px 22px -6px rgba(34, 139, 66, 0.35);
+        /* Tarjeta protagonista verde oliva lima para Aplicadores (HelixClean) */
+        .sa-card-featured-helix {
+            background: linear-gradient(45deg, #86B71E 0%, #76A419 52%, #638D14 100%);
+            box-shadow: 0 10px 22px -6px rgba(100, 142, 21, 0.32);
         }
 
         /* Sombreado verde oscuro para el contenedor Hero */
@@ -85,7 +89,7 @@
             box-shadow: 0 14px 30px -6px rgba(10, 54, 34, 0.30);
         }
 
-        /* Tipografía geométrica ancha y ultra-pesada para números, Obsequio, +1 y marcas SpeedWet */
+        /* Tipografía ultra-pesada para números, Obsequio, +1 y marcas SpeedWet */
         .font-brand-black {
             font-family: 'Libre Franklin', sans-serif;
             font-weight: 900;
@@ -104,16 +108,16 @@
         <!-- 1. BLOQUE HERO -->
         <section class="flex flex-col gap-3">
             <h1 class="text-[28px] leading-[1.15] tracking-tight text-sa-dark">
-                <span class="font-light block">Maximizá el rendimiento</span>
-                <span class="font-extrabold block">de tu dron en cada vuelo.</span>
+                <span class="font-light block">Máxima precisión en cada</span>
+                <span class="font-extrabold block">vuelo de aplicación.</span>
             </h1>
             <p class="text-[14px] text-gray-600 leading-relaxed">
-                Una alianza estratégica entre SpeedAgro y Vistaguay para cuidar la
-                <strong class="font-bold text-gray-900">vida útil de tu equipo</strong> y potenciar tus
-                <strong class="font-bold text-gray-900">aplicaciones aéreas</strong> de bajo volumen.
+                Una alianza estratégica entre SpeedAgro y Vistaguay para potenciar la
+                <strong class="font-bold text-gray-900">calidad de tu servicio</strong> y el
+                <strong class="font-bold text-gray-900">rendimiento de tu dron</strong> en cada vuelo.
             </p>
 
-            <!-- Imagen Hero Horizontal Redondeada con sombreado verde oscuro SpeedAgro -->
+            <!-- Imagen Hero Horizontal Redondeada -->
             <div class="w-full rounded-2xl overflow-hidden mt-1 bg-sa-dark sa-hero-shadow">
                 <img src="images/hero-alianza.jpg"
                     onerror="this.onerror=null; this.src='https://placehold.co/880x440/0A3622/FACC15?text=SpeedAgro+%C3%97+Vistaguay+Experts';"
@@ -174,20 +178,21 @@
             </div>
         </section>
 
-        <!-- 3. SECCIÓN: SOLUCIONES PARA TU EQUIPO -->
+        <!-- 3. SECCIÓN: SOLUCIONES PARA TUS APLICACIONES -->
         <section class="flex flex-col gap-3.5">
             <h2 class="text-[18px] leading-tight text-gray-900">
-                <span class="font-normal">Soluciones para </span><strong class="font-extrabold">tu equipo.</strong>
+                <span class="font-normal">Soluciones para </span><strong class="font-extrabold">tus
+                    aplicaciones.</strong>
             </h2>
 
-            <!-- Tarjeta Protagonista Verde Claro Vibrante (HelixClean destacado para Pilotos) -->
-            <div class="rounded-2xl p-5 sa-card-featured text-white flex items-center justify-between gap-4">
+            <!-- Tarjeta Protagonista Verde Lima (HelixClean destacado para Pilotos) -->
+            <div class="rounded-2xl p-5 sa-card-featured-helix text-white flex items-center justify-between gap-4">
                 <div class="flex flex-col items-start shrink-0">
                     <span
-                        class="bg-white text-[#1C7C38] text-[8.5px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-2">
+                        class="bg-white text-[#5B9112] text-[8.5px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-2">
                         DESTACADO
                     </span>
-                    <span class="text-[10.5px] font-extrabold italic text-sa-gold leading-none">
+                    <span class="text-[10.5px] font-extrabold italic text-sa-dark leading-none">
                         SpeedWet
                     </span>
                     <span class="font-brand-black text-[21px] text-white leading-tight pr-1">
@@ -195,13 +200,13 @@
                     </span>
                 </div>
 
-                <div class="flex flex-col gap-1 border-l border-white/20 pl-3.5">
-                    <span class="text-[9px] font-extrabold uppercase tracking-wider text-sa-gold">
-                        LIMPIADOR Y DESINCRUSTANTE
+                <div class="flex flex-col gap-1 border-l border-white/25 pl-3.5">
+                    <span class="text-[9px] font-extrabold uppercase tracking-wider text-sa-dark">
+                        LIMPIADOR · DESINCRUSTANTE
                     </span>
                     <p class="text-[11.5px] text-white/95 leading-snug">
-                        Mantiene picos, cañerías y tanques impecables por dentro y por fuera, evitando obstrucciones y
-                        alargando la vida útil del dron.
+                        Limpieza profunda de tanque, bombas y boquillas. Evita la contaminación cruzada entre lotes y
+                        clientes y alarga la vida útil de tu dron.
                     </p>
                 </div>
             </div>
@@ -220,7 +225,8 @@
                         COADYUVANTE MULTIACCIÓN
                     </span>
                     <p class="text-[11.5px] text-gray-500 leading-relaxed">
-                        Ultra concentrado y con el balance exacto de activos para aplicaciones aéreas de precisión.
+                        Más cobertura y menos deriva en cada vuelo, con el balance justo de activos para la aplicación
+                        aérea.
                     </p>
                 </div>
 
@@ -236,7 +242,8 @@
                         COMPATIBILIZADOR
                     </span>
                     <p class="text-[11.5px] text-gray-500 leading-relaxed">
-                        Asegura la estabilidad de la mezcla y previene incompatibilidades entre múltiples activos.
+                        Evita cortes, grumos y boquillas tapadas: mezclas estables en el tanque, aun con múltiples
+                        activos.
                     </p>
                 </div>
             </div>
@@ -267,7 +274,7 @@
                             Obsequio
                         </span>
                         <span class="text-[10.5px] font-semibold text-white leading-tight mt-1.5">
-                            1 HelixClean<br>de 250 cc
+                            HelixClean<br>250 ml
                         </span>
                     </div>
                 </div>
@@ -280,7 +287,8 @@
                             Regalo en tu primera compra
                         </h3>
                         <p class="text-[11.5px] text-gray-500 leading-snug">
-                            Comprando 1 caja de SpeedWet HelixClean (6 L). Además sumás puntos en GreenerStore.
+                            Comprando una caja de cualquiera de los 3 productos del programa. Además sumás puntos en
+                            GreenerStore.
                         </p>
                     </div>
                     <div
@@ -289,7 +297,7 @@
                             +1
                         </span>
                         <span class="text-[10.5px] font-semibold text-white leading-tight mt-1.5">
-                            HelixClean de<br>250 cc de regalo
+                            obsequio<br>de regalo
                         </span>
                     </div>
                 </div>
@@ -313,8 +321,7 @@
                             Registrate en GreenerStore
                         </h3>
                         <p class="text-[12px] text-gray-500 leading-relaxed">
-                            Completá el formulario e ingresá al programa de beneficios de SpeedAgro con perfil <strong
-                                class="font-semibold text-gray-700">Aplicador</strong>.
+                            Completá el formulario e ingresá al programa de beneficios de SpeedAgro.
                         </p>
                     </div>
                 </div>
@@ -345,7 +352,7 @@
                             Sumá tu regalo en la primera compra
                         </h3>
                         <p class="text-[12px] text-gray-500 leading-relaxed">
-                            En tu primera compra elegible en el distribuidor recibís una botella extra y sumás puntos en
+                            En tu primera compra elegible en el distribuidor te llevás un obsequio y sumás puntos en
                             GreenerStore.
                         </p>
                     </div>
@@ -361,7 +368,7 @@
                 class="h-6 w-auto object-contain mb-4 brightness-0 invert" />
 
             <h2 class="text-[20px] leading-snug text-white mb-5">
-                <span class="font-light block">Potenciá cada aplicación</span>
+                <span class="font-light block">Potenciá tu servicio</span>
                 <span class="font-extrabold block">y accedé a tus beneficios.</span>
             </h2>
 
